@@ -1,3 +1,3 @@
-a=70
+a=10000
 print("Hello World")
 print("hello world1")
